@@ -1,0 +1,2 @@
+ERROR - 2025-02-24 16:03:50 --> Severity: Warning --> Trying to access array offset on value of type null /home/indraset/public_html/@sekolah.bppi.sch.id/application/controllers/admin/Pegawai.php 248
+ERROR - 2025-02-24 16:03:50 --> Severity: Warning --> Cannot modify header information - headers already sent by (output started at /home/indraset/public_html/@sekolah.bppi.sch.id/system/core/Exceptions.php:272) /home/indraset/public_html/@sekolah.bppi.sch.id/system/helpers/url_helper.php 565

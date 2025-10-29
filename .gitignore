@@ -1,0 +1,12 @@
+# Codeigniter 3.1
+/vendor/
+.env
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+/public/uploads/*
+
+# IDE
+.vscode/
+.idea/

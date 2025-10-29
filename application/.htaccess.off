@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /web-sekolah/
+
+    # Jika file atau folder tidak ditemukan, arahkan ke index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+
+    # Izinkan file statis (gambar, css, js, ikon)
+    <FilesMatch "\.(ico|png|jpe?g|gif|css|js|svg|woff2?|ttf|woff)$">
+        Require all granted
+    </FilesMatch>
+</IfModule>

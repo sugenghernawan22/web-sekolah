@@ -1,0 +1,16 @@
+ERROR - 2025-10-06 10:00:21 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:21 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:34 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:35 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:36 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:37 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:00:38 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:02:19 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:02:19 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:02:27 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:02:27 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:02:58 --> Severity: Warning --> unlink(./assets/img/609abbd4a1dc3265d8c44199c3d459bc.png): No such file or directory C:\xampp\htdocs\web-sekolah\application\controllers\admin\website\Settings.php 107
+ERROR - 2025-10-06 10:02:58 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:03:20 --> 404 Page Not Found: Assets/img
+ERROR - 2025-10-06 10:03:30 --> Severity: Warning --> unlink(./assets/img/your-logo.png): No such file or directory C:\xampp\htdocs\web-sekolah\application\controllers\admin\website\Settings.php 177
+ERROR - 2025-10-06 11:14:38 --> Severity: Warning --> Attempt to read property "id" on null C:\xampp\htdocs\web-sekolah\application\controllers\admin\Kejuruan.php 72
